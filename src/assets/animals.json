@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "name": "Lion",
+    "img_dir": "/images/lion.png",
+    "prounciation": "/audio/pronounciations/lion.mp3",
+    "diets": "🥩 Carnivore: zebras, wildebeest, buffalo",
+    "location": "🌍 Africa (savannas, grasslands); tiny population in India",
+    "sound": "/audio/sounds/lion.wav"
+  },
+  {
+    "id": 2,
+    "name": "Elephant",
+    "img_dir": "/images/elephant.png",
+    "prounciation": "/audio/pronounciations/elephant.mp3",
+    "diets": "🌿 Herbivore: grass, leaves, bark, fruit",
+    "location": "🌍 Africa (savannas, forests) & Asia (India, SE Asia forests",
+    "sound": "/audio/sounds/elephant.mp3"
+  },
+
+  {
+    "id": 4,
+    "name": "Dolphin",
+    "img_dir": "/images/dolphin.png",
+    "prounciation": "/audio/pronounciations/dolphin.mp3",
+    "diets": "🐟 Carnivore: fish, squid, shrimp",
+    "location": "🌊 All oceans worldwide; coastal waters, rivers, bays",
+    "sound": "/audio/sounds/dolphin.mp3"
+  },
+  {
+    "id": 5,
+    "name": "Pig",
+    "img_dir": "/images/pig.png",
+    "prounciation": "/audio/pronounciations/pig.mp3",
+    "diets": "🥜 Omnivore: roots, fruits, insects, small animals",
+    "location": "🌍 Europe, Asia, North America; forests, grasslands, swamps",
+    "sound": "/audio/sounds/pig.mp3"
+  },
+  {
+    "id": 6,
+    "name": "Penguin",
+    "img_dir": "/images/penguin.png",
+    "prounciation": "/audio/pronounciations/penguin.mp3",
+    "diets": "🐟 Carnivore: fish, krill, squid",
+    "location": "🌏 Southern Hemisphere: Antarctica, South America, Africa, Australia, NZ",
+    "sound": "/audio/sounds/penguin.mp3"
+  },
+  {
+    "id": 7,
+    "name": "Frog",
+    "img_dir": "/images/frog.png",
+    "prounciation": "/audio/pronounciations/frog.mp3",
+    "diets": "Carnivore: insects, worms, small invertebrates",
+    "location": "🌍 Worldwide (except Antarctica); ponds, forests, wetlands",
+    "sound": "/audio/sounds/frog.mp3"
+  },
+  {
+    "id": 8,
+    "name": "Bees",
+    "img_dir": "/images/bee.png",
+    "prounciation": "/audio/pronounciations/bees.mp3",
+    "diets": "🌸 Herbivore: nectar & pollen from flowers",
+    "location": "🌍 All continents except Antarctica; gardens, meadows, forests",
+    "sound": "/audio/sounds/bees.mp3"
+  },
+  {
+    "id": 9,
+    "name": "Rabbit",
+    "img_dir": "/images/rabbit.png",
+    "prounciation": "/audio/pronounciations/rabbit.mp3",
+    "diets": "🥕 Herbivore: grass, clover, vegetables, bark",
+    "location": "🌍 Worldwide; meadows, forests, grasslands, burrows",
+    "sound": "/audio/sounds/rabbit.mp3"
+  },
+  {
+    "id": 10,
+    "name": "Horse",
+    "img_dir": "/images/horse.png",
+    "prounciation": "/audio/pronounciations/horse.mp3",
+    "diets": "🌾 Herbivore: grass, hay, grains",
+    "location": "🌍 Originally Eurasian steppes; now worldwide on farms & wild ranges",
+    "sound": "/audio/sounds/horse.mp3"
+  },
+  {
+    "id": 11,
+    "name": "Cow",
+    "img_dir": "/images/cow.png",
+    "prounciation": "/audio/pronounciations/cow.mp3",
+    "diets": "🌿 Herbivore: grass, hay, grains, silage",
+    "location": "🌍 Worldwide on farms; originally from Europe/Asia grasslands",
+    "sound": "/audio/sounds/cow.mp3"
+  },
+  {
+    "id": 12,
+    "name": "Sheep",
+    "img_dir": "/images/sheep.png",
+    "prounciation": "/audio/pronounciations/sheep.mp3",
+    "diets": "🌾 Herbivore: grass, clover, hay",
+    "location": "🌍 Worldwide on farms; wild ancestors in mountains of Europe/Asia",
+    "sound": "/audio/sounds/sheep.mp3"
+  },
+  {
+    "id": 13,
+    "name": "Duck",
+    "img_dir": "/images/duck.png",
+    "prounciation": "/audio/pronounciations/duck.mp3",
+    "diets": "🦆 Omnivore: plants, seeds, insects, small fish",
+    "location": "🌍 Worldwide; ponds, lakes, rivers, wetlands, coastal areas",
+    "sound": "/audio/sounds/duck.mp3"
+  },
+  {
+    "id": 14,
+    "name": "Dog",
+    "img_dir": "/images/dog.png",
+    "prounciation": "/audio/pronounciations/dog.mp3",
+    "diets": "🥩 Omnivore: meat, grains, vegetables (fed by humans)",
+    "location": "🌍 Worldwide with humans; wild ancestors (wolves) in forests, tundra",
+    "sound": "/audio/sounds/dog.mp3"
+  },
+  {
+    "id": 15,
+    "name": "Cat",
+    "img_dir": "/images/cat.png",
+    "prounciation": "/audio/pronounciations/cat.mp3",
+    "diets": "🐭Carnivore: meat, small rodents, birds",
+    "location": "🌍 Worldwide with humans; wild ancestors in Africa/Europe/Asia",
+    "sound": "/audio/sounds/cat.mp3"
+  },
+  {
+    "id": 16,
+    "name": "Rooster",
+    "img_dir": "/images/rooster.png",
+    "prounciation": "/audio/pronounciations/rooster.mp3",
+    "diets": "🌾Omnivore: seeds, grains, insects, small reptiles",
+    "location": "🌍 Worldwide on farms; originally from Southeast Asia jungles",
+    "sound": "/audio/sounds/rooster.mp3"
+  },
+  {
+    "id": 17,
+    "name": "Chicken",
+    "img_dir": "/images/chicken.png",
+    "prounciation": "/audio/pronounciations/chicken.mp3",
+    "diets": "🌾Omnivore: seeds, insects, worms, plants",
+    "location": "🌍 Worldwide on farms; originally from Southeast Asia forests",
+    "sound": "/audio/sounds/chicken.mp3"
+  },
+  {
+    "id": 18,
+    "name": "Monkey",
+    "img_dir": "/images/monkey.png",
+    "prounciation": "/audio/pronounciations/monkey.mp3",
+    "diets": "🍌 Omnivore: fruits, leaves, insects, eggs",
+    "location": "🌴 Africa, Asia, Central & South America; rainforests, mountains",
+    "sound": "/audio/sounds/monkey.mp3"
+  },
+  {
+    "id": 19,
+    "name": "Bird",
+    "img_dir": "/images/bird.png",
+    "prounciation": "/audio/pronounciations/bird.mp3",
+    "diets": "🌾 Varies: seeds, nectar, insects, fish, or meat",
+    "location": "🌍 Every continent; forests, cities, oceans, deserts, polar regions",
+    "sound": "/audio/sounds/bird.mp3"
+  },
+  {
+    "id": 20,
+    "name": "Owl",
+    "img_dir": "/images/owl.png",
+    "prounciation": "/audio/pronounciations/owl.mp3",
+    "diets": "🐭 Carnivore: mice, voles, insects, small birds",
+    "location": "🌍 Worldwide; forests, grasslands, deserts, farmlands, cities",
+    "sound": "/audio/sounds/owl.mp3"
+  },
+  {
+    "id": 21,
+    "name": "Goat",
+    "img_dir": "/images/goat.png",
+    "prounciation": "/audio/pronounciations/goat.mp3",
+    "diets": "🌿 Herbivore: grass, leaves, shrubs, bark",
+    "location": "🌍 Mountains of Europe/Asia (wild); worldwide on farms (domestic)",
+    "sound": "/audio/sounds/goat.mp3"
+  },
+  {
+    "id": 22,
+    "name": "Tiger",
+    "img_dir": "/images/tiger.png",
+    "prounciation": "/audio/pronounciations/tiger.mp3",
+    "diets": "🥩 Carnivore: deer, wild boar, buffalo",
+    "location": "🌏 Asia: India, Russia, SE Asia; forests, grasslands, mangroves",
+    "sound": "/audio/sounds/tiger.mp3"
+  },
+  {
+    "id": 23,
+    "name": "Donkey",
+    "img_dir": "/images/donkey.png",
+    "prounciation": "/audio/pronounciations/donkey.mp3",
+    "diets": "🌾 Herbivore: grass, hay, shrubs, dry plants",
+    "location": "🌍 Africa, Middle East (wild); worldwide on farms (domestic)",
+    "sound": "/audio/sounds/donkey.mp3"
+  },
+  {
+    "id": 24,
+    "name": "Hyena",
+    "img_dir": "/images/hyena.png",
+    "prounciation": "/audio/pronounciations/hyena.mp3",
+    "diets": "🥩 Carnivore: wildebeest, zebra, scavenged meat",
+    "location": "🌍 Africa & parts of Asia; savannas, grasslands, woodlands",
+    "sound": "/audio/sounds/hyena.mp3"
+  },
+  {
+    "id": 25,
+    "name": "Whale",
+    "img_dir": "/images/whale.png",
+    "prounciation": "/audio/pronounciations/whale.mp3",
+    "diets": "🦐 Varies: krill (baleen) or fish/squid (toothed)",
+    "location": "🌊 All oceans worldwide; polar to tropical waters",
+    "sound": "/audio/sounds/whale.mp3"
+  }
+]
