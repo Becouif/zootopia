@@ -215,5 +215,68 @@
     "diets": "🦐 Varies: krill (baleen) or fish/squid (toothed)",
     "location": "🌊 All oceans worldwide; polar to tropical waters",
     "sound": "/audio/sounds/whale.mp3"
+  },
+  {
+    "id": 26,
+    "name": "Wolf",
+    "img_dir": "/images/wolf.png",
+    "prounciation": "/audio/pronounciations/wolf.mp3",
+    "diets": "🥩 Carnivore - Large mammals (deer, elk, moose, buffalo), smaller mammals, occasionally birds and fish",
+    "location": "🌍 North America (Canada, Alaska), Europe, Asia - Highly adaptable; found in forests, tundra, grasslands, deserts, and mountains",
+    "sound": "/audio/sounds/wolf.wav"
+  },
+  {
+    "id": 27,
+    "name": "Geese",
+    "img_dir": "/images/geese.png",
+    "prounciation": "/audio/pronounciations/geese.mp3",
+    "diets": "🌾 Herbivore - Grasses, seeds, grains, aquatic plants, berries",
+    "location": "🌍 Worldwide - Wetlands, lakes, ponds, marshes, rivers, grasslands, fields, and urban parks",
+    "sound": "/audio/sounds/Geese.wav"
+  },
+  {
+    "id": 28,
+    "name": "Rhinoceros",
+    "img_dir": "/images/rhinoceros.png",
+    "prounciation": "/audio/pronounciations/rhinoceros.mp3",
+    "diets": "🌿 Herbivore - White rhino: Grasses (grazer) Black rhino: Leaves, shoots, branches (browser) Asian rhinos: Grasses, fruits, aquatic plants",
+    "location": "🌍Africa: South Africa, Namibia, Zimbabwe, Kenya (savannas, grasslands, woodlands) Asia: India, Nepal, Southeast Asia (tropical forests, grasslands, riverine areas)",
+    "sound": "/audio/sounds/Rhinoceros.wav"
+  },
+  {
+    "id": 29,
+    "name": "Hawk",
+    "img_dir": "/images/hawk.png",
+    "prounciation": "/audio/pronounciations/hawk.mp3",
+    "diets": "🥩 Carnivore - Small mammals (mice, squirrels, rabbits), birds, reptiles, amphibians, insects, worms",
+    "location": "🌍 Worldwide (except Antarctica) - Open fields, woodlands, prairies, mountains, deserts, forests, and urban areas",
+    "sound": "/audio/sounds/Hawk.wav"
+  },
+  {
+    "id": 30,
+    "name": "Rattlesnake",
+    "img_dir": "/images/rattlesnake.png",
+    "prounciation": "/audio/pronounciations/rattlesnake.mp3",
+    "diets": "🥩 Carnivore - Rodents (mice, rats), small mammals, birds, lizards, amphibians",
+    "location": "🌍 Americas - Southern Canada to central Argentina; deserts, grasslands, forests, prairies, mountains, scrub brush, swamps",
+    "sound": "/audio/sounds/Rattlesnake.wav"
+  },
+  {
+    "id": 31,
+    "name": "Deer",
+    "img_dir": "/images/deer.png",
+    "prounciation": "/audio/pronounciations/deer.mp3",
+    "diets": "🌿 Herbivore - Grasses, leaves, twigs, buds, fruits, nuts, acorns, bark, agricultural crops",
+    "location": "🌍 North America, Europe, Asia - Forests, woodlands, swamps, farmlands, brushy areas, meadows, and even urban/suburban areas",
+    "sound": "/audio/sounds/deer.mp3"
+  },
+  {
+    "id": 32,
+    "name": "Squirrel",
+    "img_dir": "/images/whale.png",
+    "prounciation": "/audio/pronounciations/squirrel.mp3",
+    "diets": "🥜 Herbivore/Omnivore - Nuts, seeds, fruits, fungi, bark, occasionally insects, eggs, small vertebrates",
+    "location": " 🌍 Worldwide - Deciduous and coniferous forests, woodlands, parks, gardens, residential areas, and urban environments",
+    "sound": "/audio/sounds/squirrel.mp3"
   }
 ]
